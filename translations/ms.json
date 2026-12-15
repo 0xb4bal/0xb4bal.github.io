@@ -336,7 +336,21 @@
     "Correlate internally": "Korelasi secara dalaman",
     "Enrich and weigh": "Enrich dan timbang",
     "Decide with confidence": "Putuskan dengan tahap keyakinan",
-    "Reputation enters at step 4, after internal context, never as the first answer.": "Reputasi hanya masuk pada langkah 4, selepas konteks dalaman, bukan sebagai jawapan pertama."
+    "Reputation enters at step 4, after internal context, never as the first answer.": "Reputasi hanya masuk pada langkah 4, selepas konteks dalaman, bukan sebagai jawapan pertama.",
+    "CV — Muhammed Iqbal Hamdzan": "CV — Muhammed Iqbal Hamdzan",
+    "Curriculum vitae of Muhammed Iqbal Hamdzan, SOC analyst in Kuala Lumpur: experience, skills, certification and education.": "Curriculum vitae Muhammed Iqbal Hamdzan, SOC Analyst di Kuala Lumpur: pengalaman, kemahiran, pensijilan dan pendidikan.",
+    "CURRICULUM VITAE": "CURRICULUM VITAE",
+    "Save as PDF": "Simpan sebagai PDF",
+    "Choose “Save as PDF” in the print dialog to download a copy.": "Pilih “Simpan sebagai PDF” dalam tetingkap cetak untuk memuat turun salinan.",
+    "Summary": "Ringkasan",
+    "PERSONAL LAB": "MAKMAL PERIBADI",
+    "Certification": "Pensijilan",
+    "Cybersecurity Analyst · Jan 2026": "Cybersecurity Analyst · Jan 2026",
+    "Selected projects": "Projek pilihan",
+    "More projects and investigation notes:": "Lebih banyak projek dan nota siasatan:",
+    "View CV": "Lihat CV",
+    "Print or save as PDF": "Cetak atau simpan sebagai PDF",
+    "VirusTotal · AbuseIPDB · Cisco Talos · IBM X-Force · MITRE ATT&CK · Incident reporting": "VirusTotal · AbuseIPDB · Cisco Talos · IBM X-Force · MITRE ATT&CK · Incident reporting"
   },
   "ui": {
     "Context": "Context",
@@ -396,6 +410,7 @@
     "COMPTIA · JAN 2026", "Universiti Kuala Lumpur (UniKL)", "Politeknik Mersing", "CompTIA CySA+ (Jan 2026)",
     "$ connect --analyst iqbal", "LinkedIn", "security@iqbalhamdzan.xyz", "GitHub ↗", "LinkedIn ↗", "visitor@iqbal-soc: ~", "ESC ×", "visitor:~$",
     "help", "whoami", "skills", "workflow", "ESC", "terminal", "/ terminal", "☰ Menu", "EN", "BM", "English", "Bahasa Melayu",
-    "IOC enrichment", "IP", "DOMAIN", "URL", "HASH", "ENRICH", "JSON", "CSV", "INC", "Model A", "Model B", "Model C", "16 Sep 2026"
+    "IOC enrichment", "IP", "DOMAIN", "URL", "HASH", "ENRICH", "JSON", "CSV", "INC", "Model A", "Model B", "Model C", "16 Sep 2026",
+    "CV", "CompTIA CySA+", "iqbalhamdzan.xyz", "linkedin.com/in/iqbalhamdzan", "iqbalhamdzan.xyz/projects", "IBM QRadar · QRadar AQL · Microsoft Sentinel · Splunk · LogRhythm · Cortex XSOAR", "CrowdStrike Falcon · Trellix · Vectra · Trend Micro Apex", "Sigma · Wazuh / Elastic · Python · JavaScript"
   ]
 }

@@ -193,6 +193,10 @@
 
   all('.mobile-menu nav a').forEach(link => link.addEventListener('click', () => link.closest('details').removeAttribute('open')));
   all('[data-year]').forEach(node => { node.textContent = new Date().getFullYear(); });
+  all('[data-print]').forEach(button => {
+    button.hidden = false;
+    button.addEventListener('click', () => window.print());
+  });
   all('.copy-email').forEach(button => {
     if (!navigator.clipboard?.writeText) return;
     button.hidden = false;

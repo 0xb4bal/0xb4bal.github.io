@@ -12,10 +12,10 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = (
     "index.html", "about.html", "projects.html", "notes/index.html",
-    "notes/alert-to-disposition.html", "notes/ioc-enrichment-workflow.html", "404.html",
+    "notes/alert-to-disposition.html", "notes/ioc-enrichment-workflow.html", "404.html", "cv.html",
 )
 ORIGIN = "https://iqbalhamdzan.xyz"
-VERSION = "2026112401"
+VERSION = "2026121501"
 DATA = json.loads((ROOT / "translations/ms.json").read_text(encoding="utf-8"))
 COPY = DATA["text"] | DATA["ui"]
 UNCHANGED = set(DATA["unchanged"])
