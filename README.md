@@ -50,6 +50,7 @@ following the [GitHub Pages documentation](https://docs.github.com/en/pages/conf
 |---|---|
 | `index.html` | Home page |
 | `about.html` | Professional background and contact |
+| `cv.html` | Printable one-page CV built from the site's content |
 | `projects.html` | Project links |
 | `notes/index.html` | Notes index |
 | `notes/ioc-enrichment-workflow.html` | Enrichment methodology |
@@ -59,12 +60,15 @@ following the [GitHub Pages documentation](https://docs.github.com/en/pages/conf
 | `assets/favicon.svg` | Sunset IH monogram favicon |
 | `assets/iqbal-portrait.webp` | Transparent portrait used in the hero card |
 | `assets/sunset-skyline.svg` | Original palm and Kuala Lumpur skyline artwork |
-| `assets/fonts/` | Self-hosted Bebas Neue display font and OFL license |
+| `assets/og-image.jpg` | 1200×630 link-preview image for social and chat apps |
+| `assets/apple-touch-icon.png` | Home-screen icon for iPhone and iPad |
+| `assets/fonts/` | Self-hosted Bebas Neue, Inter and JetBrains Mono (woff2) with their OFL licences |
 | `notes/alert-to-disposition.html` | Investigation methodology |
 | `assets/language.js` | EN / BM switch and remembered language choice |
 | `assets/translations.js` | Generated Malay strings for dynamic messages |
 | `translations/ms.json` | Malay translation dictionary |
 | `scripts/build-locales.py` | Generates `ms/` pages and `assets/translations.js` |
+| `scripts/og-image.html` | Source layout for `assets/og-image.jpg` |
 | `ms/` | Generated Malay pages |
 | `.nojekyll` | Disables Jekyll processing |
 | `CNAME` | Custom domain |
@@ -78,7 +82,22 @@ No application packages, external scripts, trackers, or build tools are required
 - Project filters separate SOC automation from personal lab and AI experiments. All projects remain visible without JavaScript.
 - Animation respects the system reduced-motion setting. An explicit language preference is stored locally.
 - The GTA VI-inspired sunset theme uses original palm and Kuala Lumpur skyline artwork, warm pink and peach accents, and aqua details. The identity card uses Iqbal's portrait with a transparent background; the header and favicon retain the IH monogram.
-- Bebas Neue is self-hosted under the SIL Open Font License; its license is included in `assets/fonts/OFL.txt`. The artwork is in `assets/sunset-skyline.svg`. No visitor telemetry, live incident feeds, or external scripts are used.
+- Bebas Neue (headings), Inter (body) and JetBrains Mono (labels) are self-hosted Latin woff2 subsets under the SIL Open Font License; each licence is in `assets/fonts/`. The artwork is in `assets/sunset-skyline.svg`. No visitor telemetry, live incident feeds, or external scripts are used.
+
+## Updating visuals
+
+- **Project cards** open with a small illustrated diagram (`.project-visual`) drawn from each
+  project's description. To show a real screenshot instead, replace that card's
+  `<div class="project-visual">…</div>` on both `index.html` and `projects.html` with
+  `<img class="project-shot" src="/assets/projects/NAME.webp" alt="…" width="…" height="…">`
+  It is styled to the same height as the diagrams. Crop out any employer, client or personal data first.
+- **CV**: `cv.html` prints to a one-page A4 PDF from the browser. To offer your own PDF
+  instead, add it under `assets/` and point the header `CV` links at it.
+- **Link preview**: after changing the name, role or portrait, serve the site locally, open
+  `/scripts/og-image.html` at a 1200×630 window and save a screenshot over
+  `assets/og-image.jpg` (JPEG keeps it near 100 KB).
+- **Note dates** show when each note was first published. Add the same
+  `<p class="note-meta">` line and a `<td>` date to `notes/index.html` for new notes.
 
 ## English and Bahasa Melayu
 
