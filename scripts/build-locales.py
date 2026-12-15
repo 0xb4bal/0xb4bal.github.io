@@ -60,6 +60,7 @@ class MalayPage(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.parts = []
         self.missing = set()
+        self.raw = False
 
     def translate(self, text):
         key = re.sub(r"\s+", " ", text).strip()
@@ -72,6 +73,7 @@ class MalayPage(HTMLParser):
         return text
 
     def start(self, tag, attrs, self_closing=False):
+        self.raw = tag in ("script", "style") and not self_closing
         original = dict(attrs)
         updated = dict(attrs)
         if tag == "html":
@@ -91,7 +93,7 @@ class MalayPage(HTMLParser):
                 updated["href"] = href.replace(ORIGIN + "/", ORIGIN + "/ms/", 1)
         if tag == "meta":
             kind = updated.get("property", updated.get("name"))
-            if kind in ("description", "og:title", "og:description"):
+            if kind in ("description", "og:title", "og:description", "og:image:alt"):
                 updated["content"] = self.translate(updated["content"])
             elif kind == "og:url":
                 updated["content"] = updated["content"].replace(ORIGIN + "/", ORIGIN + "/ms/", 1)
@@ -112,11 +114,13 @@ class MalayPage(HTMLParser):
         self.start(tag, attrs, True)
 
     def handle_endtag(self, tag):
+        self.raw = False
         # HTML parsing adjusts SVG names back to their canonical case.
         self.parts.append("</" + tag + ">")
 
     def handle_data(self, data):
-        self.parts.append(escape(self.translate(data), quote=False))
+        # Inline scripts and styles, such as structured data, are copied unchanged.
+        self.parts.append(data if self.raw else escape(self.translate(data), quote=False))
 
     def handle_comment(self, data):
         self.parts.append("<!--" + data + "-->")

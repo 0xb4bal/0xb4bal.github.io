@@ -1,0 +1,36 @@
+<!doctype html>
+<!-- Source for /assets/og-image.jpg, the 1200×630 link-preview image.
+     Open via the local server (http://localhost:8000/scripts/og-image.html) at a
+     1200×630 viewport and screenshot it to regenerate. Not linked from the site. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<title>Link preview source</title>
+<link rel="stylesheet" href="/assets/style.css">
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: #100e24; }
+  .og { position: relative; width: 1200px; height: 630px; overflow: hidden;
+    background: linear-gradient(90deg, #100e24 12%, #100e24d9 40%, #100e2433 72%, #100e2400),
+                url("/assets/sunset-skyline.svg") 70% 40% / 1400px auto no-repeat; }
+  .og::after { content: ""; position: absolute; inset: auto 0 0; height: 160px; background: linear-gradient(180deg, transparent, #100e24); }
+  .copy { position: absolute; left: 72px; top: 70px; z-index: 2; width: 640px; }
+  .tag { display: inline-flex; gap: 10px; align-items: center; font: 600 20px var(--mono); color: var(--aqua);
+    border: 1px solid #ffffff2e; background: #100e2499; padding: 9px 18px; border-radius: 40px; }
+  .tag::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--aqua); }
+  h1 { font: 400 168px/.84 var(--display); margin: 38px 0 26px; transform: skewY(-3deg); transform-origin: left; }
+  h1 span { display: block; color: #fff0e5; text-shadow: 4px 5px 0 #673b63; }
+  h1 .gradient-text { background-image: linear-gradient(110deg,#ffcd9c 5%,#ff8bbd 55%,#caa8f5); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; filter: drop-shadow(4px 5px 0 #55213f); }
+  .role { font: 500 34px/1.3 var(--sans); color: #fff3eb; margin: 0; }
+  .meta { font: 22px var(--mono); color: #e6cfe2; letter-spacing: .06em; margin-top: 16px; }
+  .meta b { color: var(--pink); font-weight: 400; }
+  .portrait { position: absolute; right: 40px; bottom: 0; height: 600px; z-index: 1; filter: drop-shadow(0 20px 40px #100e24); }
+  .url { position: absolute; right: 52px; top: 48px; z-index: 2; font: 22px var(--mono); color: #fff3eb; background: #100e24b3; padding: 8px 16px; border-radius: 6px; border: 1px solid #ffffff26; }
+</style></head>
+<body><div class="og">
+  <div class="copy">
+    <span class="tag">SOC / BLUE TEAM</span>
+    <h1><span>IQBAL</span><span class="gradient-text">HAMDZAN.</span></h1>
+    <p class="role">Security Operations Analyst</p>
+    <p class="meta">KUALA LUMPUR <b>·</b> COMPTIA CySA+</p>
+  </div>
+  <img class="portrait" src="/assets/iqbal-portrait.webp" alt="">
+  <span class="url">iqbalhamdzan.xyz</span>
+</div></body></html>
