@@ -40,8 +40,10 @@
 </div></header><div class="container"><main id="main" class="page-content"><a class="breadcrumb" href="/notes/">← all notes</a><div class="eyebrow">LAB NOTEBOOK</div>
 <p class="mono dim">detection notes &middot; threat intel &middot; triage workflow</p>
 <h1>Enriching an IP without trusting reputation</h1>
+<p class="note-meta"><time datetime="2026-09-16">16 Sep 2026</time><span>2 min read</span></p>
 <p class="lede">An IP with a bad history is a reason to look, not a conclusion. This is the enrichment order I
 use so that reputation supports an assessment instead of replacing one.</p>
+<figure class="note-diagram"><ol class="flow"><li><b>01</b>Understand the alert</li><li><b>02</b>Classify the address</li><li><b>03</b>Correlate internally</li><li><b>04</b>Enrich and weigh</li><li><b>05</b>Decide with confidence</li></ol><figcaption>Reputation enters at step 4, after internal context, never as the first answer.</figcaption></figure>
 
 <h2>The problem</h2>
 <p>Reputation lookups are cheap, which makes them the first thing an analyst does and the easiest thing to
