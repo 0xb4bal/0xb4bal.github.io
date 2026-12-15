@@ -12,29 +12,38 @@
 <meta property="og:description" content="An enrichment and triage workflow that treats reputation as supporting evidence, with the honest limitations of the tooling.">
 <meta property="og:url" content="https://iqbalhamdzan.xyz/notes/ioc-enrichment-workflow.html">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/assets/fonts/BebasNeue-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=2026112401">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:image" content="https://iqbalhamdzan.xyz/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Iqbal Hamdzan, Security Operations Analyst, in front of a sunset Kuala Lumpur skyline">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/bebas-neue-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=2026121501">
 <!-- Language alternatives -->
 <link rel="alternate" hreflang="en" href="https://iqbalhamdzan.xyz/notes/ioc-enrichment-workflow.html">
 <link rel="alternate" hreflang="ms" href="https://iqbalhamdzan.xyz/ms/notes/ioc-enrichment-workflow.html">
 <link rel="alternate" hreflang="x-default" href="https://iqbalhamdzan.xyz/notes/ioc-enrichment-workflow.html">
 <meta property="og:locale" content="en_MY">
 <meta property="og:locale:alternate" content="ms_MY">
-<script src="/assets/language.js?v=2026112401"></script>
-<script src="/assets/translations.js?v=2026112401" defer></script>
-<script src="/assets/site.js?v=2026112401" defer></script>
+<script src="/assets/language.js?v=2026121501"></script>
+<script src="/assets/translations.js?v=2026121501" defer></script>
+<script src="/assets/site.js?v=2026121501" defer></script>
 </head>
 <body><div class="ambient" aria-hidden="true"></div><a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="container header-inner">
 <a class="brand" href="/" aria-label="Iqbal SOC home"><span class="brand-monogram" aria-hidden="true">IH</span> IQBAL<small>BLUE TEAM</small></a>
 <nav class="desktop-nav" aria-label="Main navigation"><a href="/#profile">Profile</a><a href="/#experience">Experience</a><a href="/#workflow">Workflow</a><a href="/#toolkit">Toolkit</a><a href="/projects.html">Projects</a><a href="/notes/" aria-current="page">Notes</a><a href="/about.html">About</a></nav>
-<details class="mobile-menu"><summary>☰ Menu</summary><nav aria-label="Mobile navigation"><a href="/#profile">Profile</a><a href="/#experience">Experience</a><a href="/#workflow">Workflow</a><a href="/#toolkit">Toolkit</a><a href="/projects.html">Projects</a><a href="/notes/">Notes</a><a href="/#credentials">Credentials</a><a href="/about.html">About</a><a href="/#contact">Contact</a><button type="button" class="terminal-trigger" data-open-terminal aria-haspopup="dialog" hidden>/ terminal</button></nav></details>
-<div class="header-actions"><nav class="language-switch" aria-label="Language"><a href="/notes/ioc-enrichment-workflow.html" data-language="en" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a><a href="/ms/notes/ioc-enrichment-workflow.html" data-language="ms" lang="ms" hreflang="ms" aria-label="Bahasa Melayu">BM</a></nav><button class="terminal-trigger" data-open-terminal aria-haspopup="dialog" hidden><span>/</span> terminal</button><a class="button primary small" href="/#contact">Let’s talk</a></div>
+<details class="mobile-menu"><summary>☰ Menu</summary><nav aria-label="Mobile navigation"><a href="/#profile">Profile</a><a href="/#experience">Experience</a><a href="/#workflow">Workflow</a><a href="/#toolkit">Toolkit</a><a href="/projects.html">Projects</a><a href="/notes/">Notes</a><a href="/#credentials">Credentials</a><a href="/about.html">About</a><a href="/cv.html">CV</a><a href="/#contact">Contact</a><button type="button" class="terminal-trigger" data-open-terminal aria-haspopup="dialog" hidden>/ terminal</button></nav></details>
+<div class="header-actions"><nav class="language-switch" aria-label="Language"><a href="/notes/ioc-enrichment-workflow.html" data-language="en" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a><a href="/ms/notes/ioc-enrichment-workflow.html" data-language="ms" lang="ms" hreflang="ms" aria-label="Bahasa Melayu">BM</a></nav><button class="terminal-trigger" data-open-terminal aria-haspopup="dialog" hidden><span>/</span> terminal</button><a class="cv-link" href="/cv.html">CV</a><a class="button primary small" href="/#contact">Let’s talk</a></div>
 </div></header><div class="container"><main id="main" class="page-content"><a class="breadcrumb" href="/notes/">← all notes</a><div class="eyebrow">LAB NOTEBOOK</div>
 <p class="mono dim">detection notes &middot; threat intel &middot; triage workflow</p>
 <h1>Enriching an IP without trusting reputation</h1>
+<p class="note-meta"><time datetime="2026-09-16">16 Sep 2026</time><span>2 min read</span></p>
 <p class="lede">An IP with a bad history is a reason to look, not a conclusion. This is the enrichment order I
 use so that reputation supports an assessment instead of replacing one.</p>
+<figure class="note-diagram"><ol class="flow"><li><b>01</b>Understand the alert</li><li><b>02</b>Classify the address</li><li><b>03</b>Correlate internally</li><li><b>04</b>Enrich and weigh</li><li><b>05</b>Decide with confidence</li></ol><figcaption>Reputation enters at step 4, after internal context, never as the first answer.</figcaption></figure>
 
 <h2>The problem</h2>
 <p>Reputation lookups are cheap, which makes them the first thing an analyst does and the easiest thing to
@@ -96,5 +105,5 @@ a benchmark. Treat it as one analyst's calibration, not a standard.</p></div>
 <a href="/notes/">Detection notes<small>Notebook</small></a>
 <a href="/notes/ioc-enrichment-workflow.html">Enriching an IP without trusting reputation<small>Read</small></a>
 <a href="/notes/alert-to-disposition.html">From alert to defensible assessment<small>Read</small></a>
-<a href="/about.html">About & contact<small>Background</small></a>
+<a href="/about.html">About & contact<small>Background</small></a><a href="/cv.html">CV<small>Print or save as PDF</small></a>
 <p class="palette-empty" hidden>No matching pages. Try “workflow” or “notes”.</p></div><div class="terminal-caption">↑ ↓ to navigate · Enter to open · Esc to close</div></dialog></body></html>

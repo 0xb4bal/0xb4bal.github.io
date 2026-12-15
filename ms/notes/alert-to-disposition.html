@@ -12,25 +12,34 @@
 <meta property="og:description" content="Kaedah siasatan SOC umum yang dibina semula secara bebas: konteks alert, penelusuran sejarah, hasil kawalan dan penilaian dengan bukti yang dilabel.">
 <meta property="og:url" content="https://iqbalhamdzan.xyz/ms/notes/alert-to-disposition.html">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/assets/fonts/BebasNeue-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=2026112401">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:image" content="https://iqbalhamdzan.xyz/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Iqbal Hamdzan, Security Operations Analyst, berlatarbelakangkan langit senja Kuala Lumpur">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/bebas-neue-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=2026121501">
 <!-- Language alternatives -->
 <link rel="alternate" hreflang="en" href="https://iqbalhamdzan.xyz/notes/alert-to-disposition.html">
 <link rel="alternate" hreflang="ms" href="https://iqbalhamdzan.xyz/ms/notes/alert-to-disposition.html">
 <link rel="alternate" hreflang="x-default" href="https://iqbalhamdzan.xyz/notes/alert-to-disposition.html">
 <meta property="og:locale" content="ms_MY">
 <meta property="og:locale:alternate" content="en_MY">
-<script src="/assets/language.js?v=2026112401"></script>
-<script src="/assets/translations.js?v=2026112401" defer></script>
-<script src="/assets/site.js?v=2026112401" defer></script>
+<script src="/assets/language.js?v=2026121501"></script>
+<script src="/assets/translations.js?v=2026121501" defer></script>
+<script src="/assets/site.js?v=2026121501" defer></script>
 </head>
 <body><div class="ambient" aria-hidden="true"></div><a class="skip" href="#main">Langkau ke kandungan</a>
 <header class="site-header"><div class="container header-inner">
 <a class="brand" href="/ms/" aria-label="Laman utama Iqbal SOC"><span class="brand-monogram" aria-hidden="true">IH</span> IQBAL<small>BLUE TEAM</small></a>
 <nav class="desktop-nav" aria-label="Navigasi utama"><a href="/ms/#profile">Profil</a><a href="/ms/#experience">Pengalaman</a><a href="/ms/#workflow">Aliran kerja</a><a href="/ms/#toolkit">Alatan</a><a href="/ms/projects.html">Projek</a><a href="/ms/notes/" aria-current="page">Nota</a><a href="/ms/about.html">Tentang saya</a></nav>
-<details class="mobile-menu"><summary>☰ Menu</summary><nav aria-label="Navigasi mudah alih"><a href="/ms/#profile">Profil</a><a href="/ms/#experience">Pengalaman</a><a href="/ms/#workflow">Aliran kerja</a><a href="/ms/#toolkit">Alatan</a><a href="/ms/projects.html">Projek</a><a href="/ms/notes/">Nota</a><a href="/ms/#credentials">Kelayakan</a><a href="/ms/about.html">Tentang saya</a><a href="/ms/#contact">Hubungi</a><button type="button" class="terminal-trigger" data-open-terminal aria-haspopup="dialog" hidden>/ terminal</button></nav></details>
-<div class="header-actions"><nav class="language-switch" aria-label="Bahasa"><a href="/notes/alert-to-disposition.html" data-language="en" lang="en" hreflang="en" aria-label="English">EN</a><a href="/ms/notes/alert-to-disposition.html" data-language="ms" lang="ms" hreflang="ms" aria-label="Bahasa Melayu" aria-current="page">BM</a></nav><button class="terminal-trigger" data-open-terminal aria-haspopup="dialog" hidden><span>/</span> terminal</button><a class="button primary small" href="/ms/#contact">Mari berbual</a></div>
-</div></header><div class="container"><main id="main" class="page-content"><a class="breadcrumb" href="/ms/notes/">← semua nota</a><div class="eyebrow">KAEDAH SIASATAN</div><p class="mono dim">Proses SOC · dibina semula secara bebas · tanpa data majikan</p><h1>Daripada alert kepada penilaian berasas</h1><p class="lede">Alert ialah titik permulaan, bukan kesimpulan. Pendekatan saya membezakan perkara yang ditunjukkan oleh log daripada inferens saya, lalu menghasilkan serahan tugas yang boleh ditindaklanjuti.</p>
+<details class="mobile-menu"><summary>☰ Menu</summary><nav aria-label="Navigasi mudah alih"><a href="/ms/#profile">Profil</a><a href="/ms/#experience">Pengalaman</a><a href="/ms/#workflow">Aliran kerja</a><a href="/ms/#toolkit">Alatan</a><a href="/ms/projects.html">Projek</a><a href="/ms/notes/">Nota</a><a href="/ms/#credentials">Kelayakan</a><a href="/ms/about.html">Tentang saya</a><a href="/ms/cv.html">CV</a><a href="/ms/#contact">Hubungi</a><button type="button" class="terminal-trigger" data-open-terminal aria-haspopup="dialog" hidden>/ terminal</button></nav></details>
+<div class="header-actions"><nav class="language-switch" aria-label="Bahasa"><a href="/notes/alert-to-disposition.html" data-language="en" lang="en" hreflang="en" aria-label="English">EN</a><a href="/ms/notes/alert-to-disposition.html" data-language="ms" lang="ms" hreflang="ms" aria-label="Bahasa Melayu" aria-current="page">BM</a></nav><button class="terminal-trigger" data-open-terminal aria-haspopup="dialog" hidden><span>/</span> terminal</button><a class="cv-link" href="/ms/cv.html">CV</a><a class="button primary small" href="/ms/#contact">Mari berbual</a></div>
+</div></header><div class="container"><main id="main" class="page-content"><a class="breadcrumb" href="/ms/notes/">← semua nota</a><div class="eyebrow">KAEDAH SIASATAN</div><p class="mono dim">Proses SOC · dibina semula secara bebas · tanpa data majikan</p><h1>Daripada alert kepada penilaian berasas</h1>
+<p class="note-meta"><time datetime="2026-10-24">24 Okt 2026</time><span>2 minit bacaan</span></p><p class="lede">Alert ialah titik permulaan, bukan kesimpulan. Pendekatan saya membezakan perkara yang ditunjukkan oleh log daripada inferens saya, lalu menghasilkan serahan tugas yang boleh ditindaklanjuti.</p>
+<figure class="note-diagram"><ol class="flow"><li><b>01</b>Context</li><li><b>02</b>Validate</li><li><b>03</b>Correlate</li><li><b>04</b>Enrich</li><li><b>05</b>Assess</li><li><b>06</b>Handoff</li></ol><figcaption>Setiap langkah menambah bukti; handoff merekodkan apa yang diketahui, apa yang disimpulkan dan apa yang masih belum pasti.</figcaption></figure>
 <h2>Urutan triage saya</h2><ol>
 <li><strong>Fahami alert.</strong> Kenal pasti tingkah laku yang disyaki, entiti terlibat, sumber, julat masa dan pencetus sebenar alert.</li>
 <li><strong>Sahkan telemetry.</strong> Periksa parsed event fields, kemudian raw payload apabila konteks penting tiada. Semak tafsiran field dan julat masa query.</li>
@@ -57,5 +66,5 @@
 <a href="/ms/notes/">Detection notes<small>Buku nota</small></a>
 <a href="/ms/notes/ioc-enrichment-workflow.html">IOC enrichment tanpa bergantung pada reputasi IP<small>Baca</small></a>
 <a href="/ms/notes/alert-to-disposition.html">Daripada alert kepada penilaian berasas<small>Baca</small></a>
-<a href="/ms/about.html">Latar belakang &amp; hubungan<small>Latar belakang</small></a>
+<a href="/ms/about.html">Latar belakang &amp; hubungan<small>Latar belakang</small></a><a href="/ms/cv.html">CV<small>Cetak atau simpan sebagai PDF</small></a>
 <p class="palette-empty" hidden>Tiada halaman sepadan. Cuba “aliran kerja” atau “nota”.</p></div><div class="terminal-caption">↑ ↓ untuk navigasi · Enter untuk buka · Esc untuk tutup</div></dialog></body></html>
